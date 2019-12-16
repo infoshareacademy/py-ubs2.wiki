@@ -28,4 +28,4 @@ The return list should be:
 LEVEL UP: try to use as few lines of code as possible.
 
 BONUS POINT: make it work for nested lists, e.g. 
-[[1,2], [3, 4, 55, 72], [4, 7, 22], [5, 87]]
+[ [1,2], [3, 4, 55, 72], [4, 7, 22], [5, 87] ]
