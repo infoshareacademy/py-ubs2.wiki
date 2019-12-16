@@ -29,3 +29,25 @@ LEVEL UP: try to use as few lines of code as possible.
 
 BONUS POINT: make it work for nested lists, e.g. 
 [ [1,2], [3, 4, 55, 72], [4, 7, 22], [5, 87] ]
+
+
+**Task 2**
+
+Create a class called Zoo. It should store a count of animals per species/kind, e.g. ammount of lions, crocodiles, etc.
+
+You should be able to create the class by passing the ammounts as keyword parameters.
+
+Create method 'update', that takes keyword parameters and adjust the count for each keyword.
+
+
+Example creation: 
+
+z = Zoo(lion=3, panther=2)
+
+Example update: 
+
+z.update(lion=-1, cheetah=2)
+
+Example initial count: 
+
+initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : 2}
