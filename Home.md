@@ -9,7 +9,7 @@ https://ehmatthes.github.io/pcc/cheatsheets/README.html
 *Basics:* https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc.pdf
 
 
-*Task 1*
+**Task 1**
 
 Implement a function that should take one parameter as input called the_list.
 
