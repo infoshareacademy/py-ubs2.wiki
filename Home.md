@@ -104,3 +104,21 @@ Store().get_food(username="normaluser", food=[])
 ```
 
 
+**TASK 4**
+
+Sort list of cars by the ratio of max_speed to weight of car.
+
+```
+cars = [Car(202, 2250), Car(190, 2200), Car(180, 2100), Car(160, 1100)]
+```
+
+
+```
+class Car(object):
+    def __init__(self, max_speed, weight):
+        self.max_speed = max_speed
+        self.weight = weight
+    
+    def __repr__(self):
+        return f"Car(max_speed={self.max_speed}, weight={self.weight})"
+```
