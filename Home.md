@@ -51,3 +51,18 @@ z.update(lion=-1, cheetah=2)
 Example initial count: 
 
 initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : 2}
+
+
+SOLUTION:
+```
+class Zoo(object):
+    def __init__(self, **kwargs):
+        print(kwargs)
+        self.count = kwargs
+        print(self.count)
+        
+    def update(self, **kwargs):
+        for k in kwargs:
+#             self.count[k] = self.count.get(k, 0) + kwargs[k]
+            self.count[k] = max(0, self.count.get(k, 0) + kwargs[k])
+```
