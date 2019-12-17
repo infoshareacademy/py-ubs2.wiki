@@ -122,3 +122,18 @@ class Car(object):
     def __repr__(self):
         return f"Car(max_speed={self.max_speed}, weight={self.weight})"
 ```
+
+Create a function that takes in a list of names (strings) and creates a dictionary where:
+
+1. keys a are lengths of the names
+2. values are list of all names that have the same length
+
+Example. For following names list:
+```
+['John', 'Johnny', 'Kate', 'Chris', 'Mike', 'Anna', 'Jon', 'Lex']
+```
+the following dictionary should be returned:
+```
+{ 3 : ['Jon',  'Lex'], 4 : ['John', 'Kate', Mike', 'Anna'], 5 : ['Chris'], 6 : ['Johnny']}
+```
+BONUS: what is a simpler way to implement it?
