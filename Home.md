@@ -123,6 +123,8 @@ class Car(object):
         return f"Car(max_speed={self.max_speed}, weight={self.weight})"
 ```
 
+**TASK 5**
+
 Create a function that takes in a list of names (strings) and creates a dictionary where:
 
 1. keys a are lengths of the names
