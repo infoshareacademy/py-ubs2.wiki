@@ -139,3 +139,20 @@ the following dictionary should be returned:
 { 3 : ['Jon',  'Lex'], 4 : ['John', 'Kate', Mike', 'Anna'], 5 : ['Chris'], 6 : ['Johnny']}
 ```
 BONUS: what is a simpler way to implement it?
+
+
+**TASK 6**
+
+Create a class called utils that has 3 methods:
+
+1. Method 'contains_zero' which takes list as input, and return True if there is a value in the list that is considered zero.
+
+2. Method 'first_letters_up' which takes list of strings as input, and return a list of the same strings, but with first letter of each word in upper-case, e.g.
+
+Input:
+['anna kalinowska', 'robert rachwal']
+
+Result:
+['Anna Kalinowska', 'Rober Rachwal']
+
+3. Method 'name_the_tuple' which takes two parameters: a tuple as first and a list of strings as second. It should return named tuple object with content of tuple and fields sames from string list.
