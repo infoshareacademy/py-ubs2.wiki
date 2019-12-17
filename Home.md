@@ -156,3 +156,9 @@ Result:
 ['Anna Kalinowska', 'Rober Rachwal']
 
 3. Method 'name_the_tuple' which takes two parameters: a tuple as first and a list of strings as second. It should return named tuple object with content of tuple and fields sames from string list.
+
+Example namedtuple definition and usage:
+```
+Person = namedtuple('Person', ['name', 'age', 'gender'])
+p = Person("John", 33, "male")
+```
