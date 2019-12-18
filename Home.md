@@ -283,3 +283,25 @@ line = "Hello! bunny@storez.com That's really $$$ and ####"
 line = re.sub('[!@#$]', '', line)
 ```
 
+
+```
+# SOLUTION
+from collections import defaultdict
+from operator import itemgetter
+with open("files/pg28198.txt") as f:
+    lines = f.readlines()
+    d = defaultdict(int)
+    for line in lines:
+        for c in "".join((string.punctuation,
+                          string.digits,
+                          '\ufeff')):
+            line = line.replace(c, "")
+            
+    
+        for word in line.split():
+            word = word.strip().lower()
+            d[word] += 1
+    print(sorted(list(d.items()),
+                 reverse=True,
+                 key=itemgetter(1))[:10])           
+```
