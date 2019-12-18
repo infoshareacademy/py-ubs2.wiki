@@ -164,7 +164,7 @@ p = Person("John", 33, "male")
 ```
 
 
-**TASK 7**
+**TASK 8**
 
 Create a function to find unique values in dictionary.
 
