@@ -305,3 +305,23 @@ with open("files/pg28198.txt") as f:
                  reverse=True,
                  key=itemgetter(1))[:10])           
 ```
+
+```
+from collections import defaultdict
+from operator import itemgetter
+trans_table = dict.fromkeys(map(ord, string.punctuation+string.digits), None)
+with open("files/pg28198.txt") as f:
+    lines = f.read()[2614:]
+    
+    sentences = re.split('[\!\?\.]', lines)
+    
+    d = defaultdict(int)
+    for sentence in sentences:
+        print(sentence)
+        sentence = sentence.translate(trans_table).strip()
+        if sentence:
+            word = sentence.split()[-1]
+            d[word] += 1
+    
+    print(sorted(list(d.items()), key=itemgetter(1), reverse=True))
+```
