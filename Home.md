@@ -267,3 +267,18 @@ Get some additional info:
 2. What's the most popular word that ends a sentence?
 3. What's the longest sentence in text?
 4. What's the most popular pair of words?
+
+```
+# Using translation table
+trans_table = dict.fromkeys(map(ord, string.punctuation), None)
+line = line.translate(trans_table)
+```
+
+```
+# Using regular expressions
+import re
+
+line = "Hello! bunny@storez.com That's really $$$ and ####"
+line = re.sub('[!@#$]', '', line)
+```
+
