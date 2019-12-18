@@ -270,6 +270,7 @@ Get some additional info:
 
 ```
 # Using translation table
+line = "Hello! bunny@storez.com That's really $$$ and ####"
 trans_table = dict.fromkeys(map(ord, string.punctuation), None)
 line = line.translate(trans_table)
 ```
