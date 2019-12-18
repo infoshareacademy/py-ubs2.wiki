@@ -253,3 +253,17 @@ print(msg.replace("!", ""))
 import string
 print((msg+"     .").strip(string.whitespace + ".!"))
 ```
+
+
+**TASK 13**
+
+Based on the same file as in the previous task:
+File to process:
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/pg28198.txt
+
+
+Get some additional info:
+1. What's the number of unique words?
+2. What's the most popular word that ends a sentence?
+3. What's the longest sentence in text?
+4. What's the most popular pair of words?
