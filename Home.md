@@ -210,7 +210,7 @@ print(C)
 # {'c'}
 ```
 
-**TASK 11**
+**TASK 9**
 
 Get rid of all whitespace characters (spaces, tabs, newlines, etc.) in a file to reveal a message. Print it out as one line.
 
@@ -234,4 +234,22 @@ with open('files/base.txt') as file_object:
 #    s = file_object.read()
 #    print(s.split("\n"))
 
+```
+
+
+
+**TASK 10**
+
+List for counters for words present in the file. What are the 10 most popular words?
+
+
+File to process:
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/pg28198.txt
+
+```
+print(msg)
+print(msg.replace("!!", "."))
+print(msg.replace("!", ""))
+import string
+print((msg+"     .").strip(string.whitespace + ".!"))
 ```
