@@ -164,7 +164,7 @@ p = Person("John", 33, "male")
 ```
 
 
-**TASK 8**
+**TASK 7**
 
 Create a function to find unique values in dictionary.
 
@@ -180,7 +180,7 @@ The result output should be:
 ["a", "b"]
 ```
 
-**TASK 10**
+**TASK 8**
 
 Implement function has_invalid_fields that take list of strings as input. It should return True if there are parameters other than:
 
