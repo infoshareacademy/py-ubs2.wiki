@@ -339,6 +339,12 @@ https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/the
 
 **TASK 15**
 
+```
+# Configuration to show all the columns in console output
+pd.set_option('display.max_columns', None)
+pd.set_option('display.width', None)
+```
+
 CSV File: https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the_list.csv
 
 0. Read CSV file you've created in previous task.
