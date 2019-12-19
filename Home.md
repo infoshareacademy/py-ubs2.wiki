@@ -346,3 +346,18 @@ CSV File: https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the
 2. Add '4' to every 'Score' and multiply it by 5. The result should be stored in the same column. Use transformation here.
 3. Create column 'percent' and insert 'Score' column value there, divided by 100.
 4. What's the average 'Score' in 'Group 4'?
+
+
+BONUS: 
+1. Add additional column called 'AltGroup' with random values for each row. The values should be strings from the following list:
+Runners
+Cooks
+Hikers
+
+2. Get average, min and max values of 'Score' and 'Magic Score' columns for each combination of 'Group Name' and 'AltGroup' column.
+
+Example result for one combination:
+```
+                      Score        Magic Score
+Group 3    Cooks      8.000000     9.525938
+```
