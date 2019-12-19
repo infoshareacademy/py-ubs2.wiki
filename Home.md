@@ -350,9 +350,12 @@ CSV File: https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the
 
 BONUS: 
 1. Add additional column called 'AltGroup' with random values for each row. The values should be strings from the following list:
+
+```
 Runners
 Cooks
 Hikers
+```
 
 2. Get average, min and max values of 'Score' and 'Magic Score' columns for each combination of 'Group Name' and 'AltGroup' column.
 
