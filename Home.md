@@ -334,3 +334,15 @@ Covert file 'the_list.txt' into CSV format and save as new file (e.g.'the_list.c
 
 File:
 https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/the_list.txt
+
+
+
+**TASK 15**
+
+CSV File: https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the_list.csv
+
+0. Read CSV file you've created in previous task.
+1. Add column 'magic' to DataFrame with random numbers from normal distribution.
+2. Add '4' to every 'Score' and multiply it by 5. The result should be stored in the same column. Use transformation here.
+3. Create column 'percent' and insert 'Score' column value there, divided by 100.
+4. What's the average 'Score' in 'Group 4'?
