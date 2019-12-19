@@ -328,3 +328,9 @@ with open("files/pg28198.txt") as f:
 
 Regular expressions playground: https://pythex.org/
 
+**TASK 14**
+
+Covert file 'the_list.txt' into CSV format and save as new file (e.g.'the_list.csv'). Figure out what is the number of columns and how are they named.
+
+File:
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/the_list.txt
