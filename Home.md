@@ -370,3 +370,13 @@ Example result for one combination:
                       Score        Magic Score
 Group 3    Cooks      8.000000     9.525938
 ```
+
+3. (BONUS) Change values in column 'Group Name' from 
+
+```
+Group 1, Group 2, ...
+```
+to
+```
+G.01, G.02, ...
+```
