@@ -425,6 +425,21 @@ month: 1-12
 id: 1-52
 ```
 
+```
+# SOLUTION:
+for year in range(2008, 2009):
+    for month in range(1, 2):
+        pathlib.Path(f"files/data/{year}/{month:02d}").mkdir(parents=True, exist_ok=True)
+        for id in range(1, 11):
+            df = pd.DataFrame(
+                {'p' : np.random.uniform(10, 20, ROWS_N),
+                 'dis' : np.random.normal(100, 1, ROWS_N),
+                 'A' : np.random.randint(10, 1001, ROWS_N),
+                 'R' : np.random.choice(['Y','N', 'UNKNOWN'], ROWS_N)})
+            df.to_csv(f"files/data/{year}/{month:02d}/{year}{month:02d}{id:03d}.csv")
+```
+
+
 **TASK 17**
 
 Create following new CSV file based on the CSV files created previously.
