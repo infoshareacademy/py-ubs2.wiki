@@ -384,3 +384,43 @@ G.01, G.02, ...
 # Formatting example:
 s = f"files/chaos/{year}/{month:02d}"
 ```
+
+
+**TASK 16**
+
+```
+# Creating directory:
+import pathlib
+pathlib.Path('files/chaos/2019/01').mkdir(parents=True, exist_ok=True)
+```
+Create a script to generate multiple CSV files in a nested directories structure.
+
+Each CSV file should be create as follows:
+
+1. Have 86400 rows.
+2. Have 4 column filled with random values:
+```
+ 'p': random values from 10 to 20 (uniform distribution)
+ 'dis': random values from normal distribution with mean value of 100
+ 'A': random integer from 10 to 1000
+ 'R': random choice from 3 values: 'Y', 'N', 'UNKNOWN'
+```
+
+Check numpy.random for helpful methods, like np.random.randint.
+
+THE STRUCTURE of directories with CSV files should be as follows:
+```
+YEAR/MONTH/(year)(month)(id).csv
+```
+For example:
+```
+2018/03/201803004.csv
+```
+NOTE: 'month' and 'day' are formatted with leading zeroes. Meaning '02' for value '2', or '003' instead of '3'. See specification of values below.
+
+You should create all possible CSV files for following values:
+```
+year: 2009-2019
+month: 1-12
+id: 1-102
+```
