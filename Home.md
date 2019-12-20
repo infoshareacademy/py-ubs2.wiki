@@ -485,3 +485,6 @@ def fc():
 ```
 %lprun -f sc sc()
 ```
+
+**SURVEY**
+https://ankiety.is-academy.pl/poll/-LDjsR30ylyU72y0gH8E/-Lvuk7eAGHPF9NiPHhSr
