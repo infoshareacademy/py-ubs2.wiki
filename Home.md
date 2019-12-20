@@ -424,3 +424,21 @@ year: 2008-2010
 month: 1-12
 id: 1-52
 ```
+
+**TASK 17**
+
+Create following new CSV file based on the CSV files created previously.
+
+Each row in new CSV file corresponds to processing one CSV file.
+New CSV should have following columns.
+
+```
+'year' : year from directory path in number format
+'month' : month from directory in number format
+'filename' : name of CSV file processed (e.g. '201803004.csv')
+'p' : average value of all 'p' values in given CSV file
+'dis' : average value of all 'dis' values in given CSV file
+'A' : median value of all 'A' values in given CSV file
+'R' : most common value from all 'R' values in given CSV file
+```
+
