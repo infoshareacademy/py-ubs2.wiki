@@ -380,3 +380,7 @@ to
 ```
 G.01, G.02, ...
 ```
+```
+# Formatting example:
+s = f"files/chaos/{year}/{month:02d}"
+```
