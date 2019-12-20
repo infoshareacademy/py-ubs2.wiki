@@ -422,5 +422,5 @@ You should create all possible CSV files for following values:
 ```
 year: 2008-2010
 month: 1-12
-id: 1-102
+id: 1-52
 ```
