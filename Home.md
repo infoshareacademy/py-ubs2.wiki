@@ -420,7 +420,7 @@ NOTE: 'month' and 'day' are formatted with leading zeroes. Meaning '02' for valu
 
 You should create all possible CSV files for following values:
 ```
-year: 2009-2019
+year: 2008-2010
 month: 1-12
 id: 1-102
 ```
